@@ -14,10 +14,38 @@
     "status": "active"
   },
   {
-    "name": "托福写作范文",
-    "icon": "📝",
-    "url": "https://wonderfulclaire.github.io/toefl-learn/",
-    "desc": "综合写作 + 学术讨论范文 + 评分指南（11 篇范文）",
+    "name": "Awesome TOEFL 2026",
+    "icon": "🏆",
+    "url": "https://wonderfulclaire.github.io/awesome-toefl/",
+    "desc": "2026 新版托福体系化备考指南、在线练习台、11 篇高分范文与 AI 备考工作流",
+    "status": "active"
+  },
+  {
+    "name": "个人理财学习路线",
+    "icon": "💰",
+    "url": "https://wonderfulclaire.github.io/finance-learning-roadmap/",
+    "desc": "从复利到资产配置的 9 课中文开源教程 + 5 个零依赖计算工具",
+    "status": "active"
+  },
+  {
+    "name": "科研训练指南",
+    "icon": "🧭",
+    "url": "https://github.com/WonderfulClaire/research-training-guide",
+    "desc": "文献调研、实验设计、会议/期刊论文与专利写作手册 + LLM/Agent 实验协议",
+    "status": "active"
+  },
+  {
+    "name": "缩短版 GRE 备考指南",
+    "icon": "📚",
+    "url": "https://github.com/WonderfulClaire/awesome-gre",
+    "desc": "面向中国考生的缩短版 GRE 备考指南：3000 词、Verbal 逻辑、Quant 陷阱与 AI 工作流",
+    "status": "active"
+  },
+  {
+    "name": "三语日常（粤/法/西）",
+    "icon": "🌍",
+    "url": "https://github.com/WonderfulClaire/daily-languages",
+    "desc": "粤语·法语·西班牙语沉浸式学习资源库（B站/YouTube/App/影视音乐精选）",
     "status": "active"
   },
   {

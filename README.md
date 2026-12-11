@@ -19,12 +19,13 @@
 
 ## 已联动的学习站与教学仓库
 
-实时目录来自 [`sites.json`](sites.json)（共 18 个）。其中带 `github.io` 的是可交互学习站/教学页，带 `github.com` 的是纯 README 教学仓库。
+实时目录来自 [`sites.json`](sites.json)（共 22 个）。其中带 `github.io` 的是可交互学习站/教学页，带 `github.com` 的是开源指南与教学仓库。
 
 | 站点 | 地址 | 类型 | 说明 |
 |------|------|------|------|
 | 🤖 交互式机器学习 ml-interactive | https://wonderfulclaire.github.io/ml-interactive/ml.html | 学习站 | 分层课程 + 5 个可动手 lab |
-| 📝 托福写作范文 | https://wonderfulclaire.github.io/toefl-learn/ | 学习站 | 综合写作 + 学术讨论范文 |
+| 🏆 Awesome TOEFL 2026 | https://wonderfulclaire.github.io/awesome-toefl/ | 学习站 | 2026 新版托福指南 + 在线练习台 + 11 篇范文 |
+| 💰 个人理财学习路线 | https://wonderfulclaire.github.io/finance-learning-roadmap/ | 学习站 | 9 课开源理财教程 + 5 个零依赖工具 |
 | 🏸 羽毛球系统学习站 | https://wonderfulclaire.github.io/badminton-court-lab/index.html | 学习站 | 动作技巧 + 19 球路 + 双打轮转 |
 | 🏊 游泳训练分析 swim-coach | https://wonderfulclaire.github.io/swim-coach/ | 学习站 | Apple Watch 数据 → 计划 + 分析 |
 | 🎹 钢琴音乐学习 | https://wonderfulclaire.github.io/music-learn/piano/index.html | 学习站 | 识谱 / 乐理 / 大调 / 技巧 |
@@ -34,6 +35,9 @@
 | 👟 鞋 · 选穿养 | https://wonderfulclaire.github.io/shoes/shoes.html | 教学页 | 场景选鞋 + 尺码换算 + 保养 |
 | ⚫ 围棋 · 规则与死活 | https://wonderfulclaire.github.io/go/go.html | 教学页 | 规则 + 术语 + 9 路互动棋盘 |
 | 🎿 滑雪 · 雪道到刹车 | https://wonderfulclaire.github.io/skiing/skiing.html | 教学页 | 雪道等级 + 装备 + 安全速查 |
+| 🧭 科研训练指南 | https://github.com/WonderfulClaire/research-training-guide | 开源指南 | 调研、实验、论文/专利与 Agent 实验协议 |
+| 📚 缩短版 GRE 备考指南 | https://github.com/WonderfulClaire/awesome-gre | 开源指南 | 3000 词 + Verbal + Quant + AI 工作流 |
+| 🌍 三语日常（粤/法/西） | https://github.com/WonderfulClaire/daily-languages | 开源指南 | 粤语·法语·西班牙语沉浸式学习资源库 |
 | 🇨🇳 理解中国社会 | https://github.com/WonderfulClaire/understanding-chinese-society | 教学仓库 | 8 维度认知地图（带数据来源） |
 | 📈 百位创业者史 | https://github.com/WonderfulClaire/history-entrepreneurs-100 | 教学仓库 | 100 位创业者索引 + 收录原则 |
 | 🌸 香水选购 | https://github.com/WonderfulClaire/perfume-selector | 教学仓库 | 10 香调家族 × 3 档价位选香树 |
